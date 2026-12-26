@@ -26,7 +26,7 @@ if a is None:
          "Drop in your HR policies. DocuMind finds what changed, what contradicts, what is missing and what "
          "to check against the Vietnam Labour Code, and every finding points to the exact sentence on the page.",
          photo="flying_pages.jpg", tag="8 docs · 0.3 s", flyers=True,
-         stats=[(30, "/30", "sample quotes verified"), (6, "", "issue types"), (0, "", "bytes sent off device")])
+         stats=[(30, "/30", "sample quotes verified"), (6, "", "issue types"), (0, "", "bytes sent to ai providers")])
     c1, c2, _ = st.columns([1.5, 1.1, 2.6])
     if c1.button("Try the NovaTech sample", type="primary", icon=":material/arrow_outward:", width="stretch"):
         stage_sample()

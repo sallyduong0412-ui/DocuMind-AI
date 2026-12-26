@@ -26,7 +26,7 @@ CAT_ICON = {
     "change": ":material/difference:", "ambiguous": ":material/blur_on:",
 }
 PAGE_PATHS = ["", "documents", "findings", "evidence", "ask", "reports"]
-PHOTO = "/app/static/"
+PHOTO = "app/static/"  # relative, so it also works when hosted under a sub-path
 _KEEP = ("analysis", "staged", "chat", "reviewer", "selected_finding", "upload_dir")
 
 
@@ -101,8 +101,8 @@ html[data-dm-theme="dark"] [data-testid="stApp"]::after {mix-blend-mode:screen;}
 
 /* logo swap in dark mode */
 html[data-dm-theme="dark"] [data-testid="stSidebarHeader"] img,
-html[data-dm-theme="dark"] [data-testid="stHeaderLogo"] img {content:url("/app/static/logo_dark.svg");}
-html[data-dm-theme="dark"] [data-testid="stSidebarCollapsedControl"] img {content:url("/app/static/logo_icon_dark.svg");}
+html[data-dm-theme="dark"] [data-testid="stHeaderLogo"] img {content:url("app/static/logo_dark.svg");}
+html[data-dm-theme="dark"] [data-testid="stSidebarCollapsedControl"] img {content:url("app/static/logo_icon_dark.svg");}
 
 /* ---------- labels & type ---------- */
 .dm-label {font-family:'JetBrains Mono', Menlo, monospace; font-size:.72rem; font-weight:600;
