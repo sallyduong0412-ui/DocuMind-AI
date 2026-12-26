@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+data/uploads/*
+data/processed/*
+data/*.sqlite
+!data/uploads/.gitkeep
+!data/processed/.gitkeep

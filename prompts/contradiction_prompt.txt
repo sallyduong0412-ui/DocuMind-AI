@@ -1,0 +1,18 @@
+version: 2
+The two passages below come from two HR policy documents that are both in force.
+
+<doc id="A" name="{{doc_a}}">
+{{text_a}}
+</doc>
+
+<doc id="B" name="{{doc_b}}">
+{{text_b}}
+</doc>
+
+Task: decide whether the two passages give rules that CANNOT both be true for the SAME group of employees, at the SAME time and under the SAME conditions.
+- A different scope (employee group, time, condition) is NOT a contradiction: set "same_scope": false.
+- Quote ONE sentence VERBATIM from each passage. Do not paraphrase or add words.
+- If unsure, set "contradiction": false.
+
+Return JSON:
+{"contradiction": true|false, "same_scope": true|false, "topic": "<short topic>", "quote_a": "<verbatim sentence from A>", "quote_b": "<verbatim sentence from B>", "explanation": "<1-2 sentences in English>", "confidence": <0..1>}

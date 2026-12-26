@@ -1,0 +1,3 @@
+# Semantic embeddings (set DOCUMIND_EMBEDDINGS=e5). Downloads about 500 MB the first time.
+sentence-transformers>=3.0
+faiss-cpu>=1.8

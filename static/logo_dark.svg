@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 48" width="230" height="48">
+  <rect x="2" y="4" width="40" height="40" rx="11" fill="#ECEAE4"/>
+  <path d="M14 12h11l7 7v16a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z" fill="#121212"/>
+  <path d="M25 12v6a1 1 0 0 0 1 1h6" fill="none" stroke="#ECEAE4" stroke-width="1.6"/>
+  <rect x="15.5" y="24" width="13" height="4.2" rx="1" fill="#E8FF47"/>
+  <rect x="15.5" y="30.5" width="9" height="1.8" rx=".9" fill="#ECEAE4" opacity=".55"/>
+  <text x="53" y="32" font-family="Inter Tight, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-0.6" fill="#ECEAE4">documind</text>
+  <text x="166" y="32" font-family="JetBrains Mono, Menlo, monospace" font-size="12" font-weight="600" fill="#ECEAE4" opacity=".55">.ai</text>
+</svg>

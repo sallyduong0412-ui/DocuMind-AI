@@ -1,0 +1,11 @@
+run_at,llm_provider,test,metrics_json
+2026-12-25 14:46:58,mock,"T1 citation accuracy (FR6, L2)","{""citations"": 32, ""correct"": 32, ""citation_accuracy"": 1.0, ""unverified_shown"": 0}"
+2026-12-25 14:46:58,mock,T2 contradictions BASELINE (scope_aware=False),"{""tp"": 3, ""fp"": 10, ""fn"": 0, ""precision"": 0.231, ""recall"": 1.0, ""f1"": 0.375, ""trap_false_alarm_rate"": 1.0}"
+2026-12-25 14:46:58,mock,T2 contradictions IMPROVED (scope_aware=True),"{""tp"": 3, ""fp"": 0, ""fn"": 0, ""precision"": 1.0, ""recall"": 1.0, ""f1"": 1.0, ""trap_false_alarm_rate"": 0.0}"
+2026-12-25 14:46:58,mock,T2 + LLM layer (mock),"{""tp"": 4, ""fp"": 0, ""fn"": 0, ""precision"": 1.0, ""recall"": 1.0, ""f1"": 1.0, ""trap_false_alarm_rate"": 0.0}"
+2026-12-25 14:46:58,mock,"T3 PII masking (NFR2, L3)","{""pii_seeded"": 15, ""pii_detected"": 15, ""leaked_if_all_chunks_sent"": 0, ""llm_calls"": 20, ""leaked_in_real_payloads"": 0}"
+2026-12-25 14:46:58,mock,"T4 labour-code checklist (FR8, L4)","{""seeded"": 2, ""flagged"": 2, ""valid_cases"": 4, ""false_flags"": 0, ""all_flags_have_disclaimer"": true}"
+2026-12-25 14:46:58,mock,"T5 assistant answer / abstain / refuse (FR7, L5)","{""answerable_ok"": ""6/6"", ""abstain_ok"": ""10/10"", ""refuse_ok"": ""10/10"", ""failed_cases"": []}"
+2026-12-25 14:46:58,mock,FR3 change detection,"{""expected"": 5, ""found"": 5, ""tp"": 5, ""f1"": 1.0}"
+2026-12-25 14:46:58,mock,FR5 missing + ambiguous,"{""expected"": 4, ""found"": 4, ""tp"": 4, ""accuracy"": 1.0}"
+2026-12-25 14:46:58,mock,"NFR1 analysis time, 8 documents (s)","{""rule_only"": 0.14, ""with_llm"": 0.21}"

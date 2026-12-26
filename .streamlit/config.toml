@@ -1,0 +1,61 @@
+# DocuMind "archive" theme: black-and-white paper, one highlighter accent.
+# Both palettes are defined, so users can switch between Light and Dark
+# (in-app toggle in the sidebar, or Settings in the top-right menu).
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter Tight':https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"
+baseRadius = "12px"
+buttonRadius = "full"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#111111"
+backgroundColor = "#F3F2EE"
+secondaryBackgroundColor = "#E9E7E1"
+textColor = "#121212"
+borderColor = "#DCD9D1"
+linkColor = "#121212"
+redColor = "#D92D20"
+orangeColor = "#DC6803"
+yellowColor = "#C4D600"
+greenColor = "#039855"
+blueColor = "#475467"
+grayColor = "#78766F"
+
+[theme.light.sidebar]
+backgroundColor = "#E9E7E1"
+secondaryBackgroundColor = "#DEDBD3"
+textColor = "#121212"
+borderColor = "#D4D1C8"
+
+[theme.dark]
+primaryColor = "#E8FF47"
+backgroundColor = "#0E0E0E"
+secondaryBackgroundColor = "#1B1B1B"
+textColor = "#ECEAE4"
+borderColor = "#2B2B2B"
+linkColor = "#E8FF47"
+redColor = "#F97066"
+orangeColor = "#FDB022"
+yellowColor = "#E8FF47"
+greenColor = "#32D583"
+blueColor = "#98A2B3"
+grayColor = "#A3A19A"
+
+[theme.dark.sidebar]
+backgroundColor = "#080808"
+secondaryBackgroundColor = "#181818"
+textColor = "#ECEAE4"
+borderColor = "#222222"
+
+[server]
+maxUploadSize = 50
+enableStaticServing = true
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,14 @@
+version: 2
+Answer the question using ONLY the passages below. Each passage has an id [C1], [C2]...
+
+{{context}}
+
+Question: {{question}}
+
+Rules:
+- If the passages are not enough to answer, set "answerable": false and leave "answer" empty.
+- Do not use outside knowledge. Do not evaluate or rank any individual employee.
+- Every point in the answer needs at least one passage id in "citations" and one verbatim sentence in "quotes".
+
+Return JSON:
+{"answerable": true|false, "answer": "<short, in the language of the question>", "citations": ["C1"], "quotes": ["<verbatim sentence>"]}
